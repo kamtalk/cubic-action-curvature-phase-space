@@ -1,3 +1,4 @@
+[fig_caustic_negativity.pdf](https://github.com/user-attachments/files/37054757/fig_caustic_negativity.pdf)
 # Cubic Action Curvature in Phase Space: From Airy Caustics to Non-Gaussian Transport
 
 Companion verification code and figure generator for:

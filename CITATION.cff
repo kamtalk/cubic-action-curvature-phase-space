@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying manuscript."
+title: "Cubic Action Curvature in Phase Space: From Airy Caustics to Non-Gaussian Transport"
+authors:
+  - family-names: Menard
+    given-names: Kenneth A.
+    orcid: "https://orcid.org/0009-0001-7789-6576"
+year: 2026
+license: MIT
+repository-code: "https://github.com/<your-username>/cubic-action-curvature-phase-space"

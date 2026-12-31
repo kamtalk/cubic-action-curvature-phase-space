@@ -20,7 +20,7 @@ Companion verification code and figure generator for:
 ## Quickstart
 
 ```bash
-git clone https://github.com/<your-username>/cubic-action-curvature-phase-space.git
+git clone https://github.com/kamtalk/cubic-action-curvature-phase-space.git
 cd cubic-action-curvature-phase-space
 pip install -r requirements.txt
 python verify_v31.py

@@ -14,7 +14,7 @@ Companion verification code and figure generator for:
 
 ## Repository Contents
 
-- `verify_v31.py` — Runs all three Section 4 verification checks (decohered Airy kernel and $\mathcal{N}(\mu)$, exact cubic-chirped Gaussian check, and $r = 0\text{--}4$ binomial moment hierarchy) and generates `fig_caustic_negativity.pdf` and `fig_caustic_negativity.png`.
+- `verify_v34.py` — Runs all three Section 4 verification checks (decohered Airy kernel and $\mathcal{N}(\mu)$, exact cubic-chirped Gaussian check, and $r = 0\text{--}4$ binomial moment hierarchy) and generates `fig_caustic_negativity.pdf` and `fig_caustic_negativity.png`.
 - `fig_caustic_negativity.pdf` / `.png` — Figure 1 from the manuscript.
 - `requirements.txt` — Python dependencies (`numpy`, `scipy`, `matplotlib`).
 - `CITATION.cff` — Machine-readable citation metadata.
@@ -25,7 +25,7 @@ Companion verification code and figure generator for:
 git clone https://github.com/kamtalk/cubic-action-curvature-phase-space.git
 cd cubic-action-curvature-phase-space
 pip install -r requirements.txt
-python verify_v31.py
+python verify_v34.py
 ```
 
 ## License

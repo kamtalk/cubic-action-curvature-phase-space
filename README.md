@@ -1,4 +1,4 @@
-<img width="3034" height="1144" alt="fig_caustic_negativity" src="https://github.com/user-attachments/assets/bea4b1ec-3969-46b8-af8a-8fedcac8db85" />
+<img width="2812" height="1185" alt="fig_caustic_negativity" src="https://github.com/user-attachments/assets/21a24a78-3967-4c52-8b9c-252a44390fdf" />
 
 # Cubic Action Curvature in Phase Space: From Airy Caustics to Non-Gaussian Transport
 

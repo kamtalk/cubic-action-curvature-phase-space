@@ -26,3 +26,10 @@ git clone https://github.com/kamtalk/cubic-action-curvature-phase-space.git
 cd cubic-action-curvature-phase-space
 pip install -r requirements.txt
 python verify_v34.py
+```
+
+Runs all three checks and regenerates Figure 1 in ~3 s (64-bit double precision, $m = \hbar = 1$).
+
+## License
+
+The verification scripts are released under the **MIT License** (see `LICENSE`).
